@@ -32,7 +32,7 @@ Die Zeile hält links und rechts einen Mindestabstand zum Rand. Ist das Fenster 
 Im Terminal in Claude Code:
 
 ```
-/plugin install usage-bar --marketplace marco1501/claude-usage-bar
+/plugin install usage-bar --marketplace forestercraft/claude-usage-bar
 ```
 
 Claude Code fragt dann `Add marketplace?`. Antworte mit `y` und wähle danach den Bereich (Scope) „user" mit Enter. Danach ist das Plugin aktiv, in neuen Sessions automatisch.
@@ -40,10 +40,10 @@ Claude Code fragt dann `Add marketplace?`. Antworte mit `y` und wähle danach de
 Aus einer normalen Shell geht es auch:
 
 ```
-claude plugin install usage-bar --marketplace marco1501/claude-usage-bar
+claude plugin install usage-bar --marketplace forestercraft/claude-usage-bar
 ```
 
-In der Desktop-App: Klick auf das **+** neben dem Eingabefeld, dann **Plugins**, **Add marketplace** mit `marco1501/claude-usage-bar`, dann **Add plugin**.
+In der Desktop-App: Klick auf das **+** neben dem Eingabefeld, dann **Plugins**, **Add marketplace** mit `forestercraft/claude-usage-bar`, dann **Add plugin**.
 
 ### Update
 
@@ -58,7 +58,7 @@ Danach Terminal und Desktop-App neu starten. Wurde das Plugin in mehreren Bereic
 
 ```
 /plugin marketplace remove forestercraft
-/plugin install usage-bar --marketplace marco1501/claude-usage-bar
+/plugin install usage-bar --marketplace forestercraft/claude-usage-bar
 ```
 
 ## Bedienung
