@@ -7,13 +7,13 @@ Eine Statuszeile für Claude Code, direkt über dem Eingabefeld. Sie zeigt dir a
 ```
 ──────────────────────────────────────────────────────────────────────────────────────────────── [-]
 
-          ▸  Modell: Sonnet 5.5 • Session • Kontext: 9 % • 5-Stunden-Limit: 9 % (bis 19:10 Uhr) • Wochenlimit: 27 % (bis Do 22:00 Uhr) ⚙
+          ▸  Modell: Sonnet 5.6 • Session • Kontext: 9 % • 5-Stunden-Limit: 9 % (bis 19:10 Uhr) • Wochenlimit: 27 % (bis Do 22:00 Uhr) ⚙
 ```
 
 **Desktop-App** (ohne Trennlinie, kompakter):
 
 ```
-▸   Modell: Sonnet 5.5   •   Session   •   Kontext: 9%   •   5h: 9% (bis 19:10)   •   Woche: 27% (bis Do 22:00)   ⚙
+▸   Modell: Sonnet 5.6   •   Session   •   Kontext: 9%   •   5h: 9% (bis 19:10)   •   Woche: 27% (bis Do 22:00)   ⚙
 ```
 
 - **Modell**: das aktuell genutzte Modell; ein Klick öffnet die Modellliste mit den Effort-Stufen
@@ -67,8 +67,8 @@ Alles geht per Mausklick, deine Auswahl wird gemerkt (auch nach einem Neustart):
 
 | Klick auf | Was passiert |
 |---|---|
-| **▸** ganz vorn | Zeile minimieren auf `▸ Sonnet 5.5 • 5h • Woche` und wieder ausklappen (grün = ausgeklappt, grau = minimiert) |
-| **Modell** | Liste nach oben: Fable 5.2 (kostenintensiv), Opus 5.5, Sonnet 5.5, Haiku 5.5. Ein Klick wechselt das Modell, ein Klick auf das aktuelle schließt die Liste nur. Rechts neben dem gewählten Modell stehen die Effort-Stufen (low, medium, high, xhigh, max); ein Klick führt `/effort <Stufe>` aus. |
+| **▸** ganz vorn | Zeile minimieren auf `▸ Sonnet 5.6 • 5h • Woche` und wieder ausklappen (grün = ausgeklappt, grau = minimiert) |
+| **Modell** | Liste nach oben: Fable (kostenintensiv), Opus, Sonnet, Haiku (ohne Versionsnummern, gewählt wird immer die neueste; die Version des aktiven Modells steht in der Zeile). Ein Klick wechselt das Modell, ein Klick auf das aktuelle schließt die Liste nur. Rechts neben dem gewählten Modell stehen die Effort-Stufen (low, medium, high, xhigh, max); ein Klick führt `/effort <Stufe>` aus. |
 | **Session** | Menü nach oben mit drei Einträgen (siehe unten) |
 | **5h- oder Wochen-Prozentzahl** | öffnet direkt die `/usage`-Seite mit allen Limits |
 | **Kontext-Prozentzahl** | öffnet `/context` |
@@ -94,8 +94,8 @@ Der Befehl `/limits` minimiert die Zeile oder klappt sie wieder aus, wie der Kli
 Die Zeile gibt es auf Deutsch und Englisch:
 
 ```
-Modell: Sonnet 5.5 • Session • Kontext: 9 % • 5-Stunden-Limit: 9 % (bis 19:10 Uhr) • Wochenlimit: 27 % (bis Do 22:00 Uhr)
-Model: Sonnet 5.5 • Session • Context: 9 % • 5-hour limit: 9 % (until 19:10) • Weekly limit: 27 % (until Thu 22:00)
+Modell: Sonnet 5.6 • Session • Kontext: 9 % • 5-Stunden-Limit: 9 % (bis 19:10 Uhr) • Wochenlimit: 27 % (bis Do 22:00 Uhr)
+Model: Sonnet 5.6 • Session • Context: 9 % • 5-hour limit: 9 % (until 19:10) • Weekly limit: 27 % (until Thu 22:00)
 ```
 
 Bei `auto` übernimmt das Plugin die Sprache aus deiner Claude-Code-Einstellung `language` (steht dort „german" oder „deutsch", ist es Deutsch, sonst Englisch). Fehlt die Einstellung, nimmt es die Systemsprache. Umstellen kannst du es über das ⚙.

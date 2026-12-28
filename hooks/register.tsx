@@ -55,12 +55,12 @@ const ZAHNRAD = '⚙︎'
 const ICONS_LAENGE = 5 // " ⚙ " mit Knopfrändern
 const PRAEFIX_LAENGE = 3 // "▸" und 2 Abstand ganz vorn
 
-// Modelle im Menü. alias: was an /model geht. Versionen bei neuen Modellen hier anpassen.
+// Modelle im Menü, ohne Versionsnummern. alias: was an /model geht, zeigt immer auf die neueste Version.
 const MODELLE = [
-  { name: 'Fable', version: '5.2', alias: 'claude-fable-5-2', muster: /fable/i, teuer: true },
-  { name: 'Opus', version: '5.5', alias: 'opus', muster: /opus/i, teuer: false },
-  { name: 'Sonnet', version: '5.5', alias: 'sonnet', muster: /sonnet/i, teuer: false },
-  { name: 'Haiku', version: '5.5', alias: 'haiku', muster: /haiku/i, teuer: false },
+  { name: 'Fable', alias: 'fable', muster: /fable/i, teuer: true },
+  { name: 'Opus', alias: 'opus', muster: /opus/i, teuer: false },
+  { name: 'Sonnet', alias: 'sonnet', muster: /sonnet/i, teuer: false },
+  { name: 'Haiku', alias: 'haiku', muster: /haiku/i, teuer: false },
 ] as const
 
 // Effort-Stufen für /effort; alle Modelle oben unterstützen alle fünf (laut Doku von Claude Code)
@@ -173,7 +173,7 @@ const ampel = (prozent: number) =>
 
 const zwei = (n: number) => String(n).padStart(2, '0')
 
-// "claude-sonnet-5-5" -> "Sonnet 5.5"
+// "claude-sonnet-5-6" -> "Sonnet 5.6"
 const modellName = (id: string) => {
   const treffer = id.match(/(opus|sonnet|haiku|fable)-(\d+)(?:-(\d+))?/i)
   if (!treffer) return id
@@ -498,7 +498,7 @@ export const register: Register = on => {
       ? await $.store.get(`effort:${aktivesModell.alias}`)
       : undefined
     const modellSpalte =
-      Math.max(...MODELLE.map(m => `${m.name} ${m.version}${m.teuer ? ` (${t.teuer})` : ''}`.length)) + 2
+      Math.max(...MODELLE.map(m => `${m.name}${m.teuer ? ` (${t.teuer})` : ''}`.length)) + 2
 
     // Trennlinie über der Zeile (wie beim Eingabefeld), darunter eine Leerzeile als Schutzraum.
     // Sie ist die oberste Zeile des Blocks; das [-] von Claude Code sitzt an ihrem rechten Ende.
@@ -686,7 +686,7 @@ export const register: Register = on => {
     // Einfluss auf die Breite der Zeile). Darüber wird Platz reserviert: Menüzeilen plus eine Leerzeile.
     const modellListe = MODELLE.map(m => {
             const istAktiv = m.muster.test(modellId)
-            const text = `${m.name} ${m.version}${m.teuer ? ` (${t.teuer})` : ''}`
+            const text = `${m.name}${m.teuer ? ` (${t.teuer})` : ''}`
 
             return (
               <Box key={m.name}>
